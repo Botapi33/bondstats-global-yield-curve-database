@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "partial",
-  "generatedAt": "2026-11-30T19:29:03.494Z",
+  "generatedAt": "2026-12-02T03:01:59.719Z",
   "marketCount": 7,
   "markets": [
     {
@@ -29,7 +29,7 @@
       "status": "stale",
       "latestDate": "2026-09-03",
       "observations": 9175,
-      "lastError": "us: no observations"
+      "lastError": "HTTP 404"
     },
     {
       "id": "de",
@@ -53,8 +53,8 @@
         "30Y"
       ],
       "status": "live",
-      "latestDate": "2026-11-30",
-      "observations": 7442
+      "latestDate": "2026-12-01",
+      "observations": 7443
     },
     {
       "id": "ea",
@@ -77,8 +77,8 @@
         "30Y"
       ],
       "status": "live",
-      "latestDate": "2026-11-27",
-      "observations": 5684
+      "latestDate": "2026-11-30",
+      "observations": 5685
     },
     {
       "id": "jp",
@@ -102,8 +102,8 @@
         "40Y"
       ],
       "status": "live",
-      "latestDate": "2026-11-27",
-      "observations": 13348
+      "latestDate": "2026-12-01",
+      "observations": 13350
     },
     {
       "id": "uk",
@@ -120,8 +120,8 @@
         "20Y"
       ],
       "status": "live",
-      "latestDate": "2026-11-26",
-      "observations": 7304
+      "latestDate": "2026-11-27",
+      "observations": 7305
     },
     {
       "id": "ca",
