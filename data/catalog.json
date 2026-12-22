@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "partial",
-  "generatedAt": "2026-12-22T00:47:43.148Z",
+  "generatedAt": "2026-12-22T14:20:53.962Z",
   "marketCount": 7,
   "markets": [
     {
@@ -53,8 +53,8 @@
         "30Y"
       ],
       "status": "live",
-      "latestDate": "2026-12-21",
-      "observations": 7457
+      "latestDate": "2026-12-22",
+      "observations": 7458
     },
     {
       "id": "ea",

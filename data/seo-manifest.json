@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:50:36.338Z",
+  "generatedAt": "2026-12-22T14:24:56.383Z",
   "hub": {
     "path": "/markets/global-yield-curve-database/",
     "title": "Global Yield Curve Database",
@@ -206,15 +206,15 @@
       "id": "de",
       "name": "Germany",
       "slug": "germany",
-      "latestDate": "2026-12-21",
-      "observationCount": 7457,
+      "latestDate": "2026-12-22",
+      "observationCount": 7458,
       "countryPage": "/markets/yield-curves/germany/",
       "historyPage": "/markets/yield-curves/germany/history/",
       "years": [
         {
           "year": "2026",
           "path": "/markets/yield-curves/germany/2026/",
-          "observationCount": 249
+          "observationCount": 250
         },
         {
           "year": "2025",
