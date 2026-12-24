@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "partial",
-  "generatedAt": "2026-12-23T23:13:32.748Z",
+  "generatedAt": "2026-12-24T14:04:28.933Z",
   "marketCount": 7,
   "markets": [
     {
@@ -77,8 +77,8 @@
         "30Y"
       ],
       "status": "live",
-      "latestDate": "2026-12-22",
-      "observations": 5701
+      "latestDate": "2026-12-23",
+      "observations": 5702
     },
     {
       "id": "jp",
@@ -102,8 +102,8 @@
         "40Y"
       ],
       "status": "live",
-      "latestDate": "2026-12-22",
-      "observations": 13365
+      "latestDate": "2026-12-23",
+      "observations": 13366
     },
     {
       "id": "uk",
